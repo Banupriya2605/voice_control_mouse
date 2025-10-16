@@ -1,0 +1,11 @@
+vosk>=0.3.44
+sounddevice>=0.4.6
+SpeechRecognition>=3.10.0
+pyaudio>=0.2.14; platform_system == "Windows"
+pyautogui>=0.9.54
+pygetwindow>=0.0.9
+pywinauto>=0.6.8
+pynput>=1.7.7
+pyinstaller>=6.3.0
+loguru>=0.7.2
+pytest>=7.4.0
